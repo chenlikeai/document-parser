@@ -1,0 +1,4 @@
+# 转换引擎（本技能只依赖标准库 + 这一个包）
+# 已验证：markitdown 0.1.10
+# [all] 含 PDF/Word/PPT/Excel/Outlook/音频 等全部转换器；只要文本类可去掉 [all]
+markitdown[all]>=0.1.10
