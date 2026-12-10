@@ -6,6 +6,7 @@ metadata:
   author: qin
   license: MIT
   requires: python>=3.10, markitdown
+作者姓名: chen cheng
 ---
 
 # 文档 → Markdown
